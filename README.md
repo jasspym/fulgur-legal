@@ -3,7 +3,7 @@
 La politique de confidentialité de l'application **Fulgur**, publiée par GitHub Pages.
 
 - Page : https://jasspym.github.io/fulgur-legal/
-- Contact : contact@jasspym.com
+- Contact : contact@jasspymstudio.com
 
 Ce dépôt ne contient QUE cette page. Le code du jeu n'y est pas.
 
